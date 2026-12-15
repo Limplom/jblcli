@@ -12,7 +12,7 @@ for **Linux, Windows and macOS**, over Bluetooth Low Energy.
 
 | Model | Status |
 |---|---|
-| **JBL Live 770NC** | ✅ tested on real hardware (Ubuntu + macOS; Windows 11: see below) |
+| **JBL Live 770NC** | ✅ tested on real hardware (Ubuntu, Windows 11, macOS) |
 | other models of the same family (`hp-bes`, ~80 IDs incl. Live 775NC) | 🟡 should work, untested – writing needs `--force` |
 | other families (Tune, Tour, Flip, Charge, …) | ⚪ recognised, no driver yet |
 
@@ -36,7 +36,7 @@ Needs [uv](https://docs.astral.sh/uv/) (it fetches a suitable Python by itself).
 **Linux / macOS**
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh          # once
-git clone https://github.com/<you>/jblcli && cd jblcli
+git clone https://github.com/Limplom/jblcli && cd jblcli
 uv sync --extra gui            # without "--extra gui" for the command line only
 uv run jblcli-gui              # GUI
 uv run jblcli-gui --install-menu   # Linux: add "JBL Control" to the app menu
@@ -45,7 +45,7 @@ uv run jblcli-gui --install-menu   # Linux: add "JBL Control" to the app menu
 **Windows 10/11** (PowerShell)
 ```powershell
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"   # once, then reopen PowerShell
-git clone https://github.com/<you>/jblcli; cd jblcli     # or: "Code → Download ZIP" and unpack
+git clone https://github.com/Limplom/jblcli; cd jblcli     # or: "Code → Download ZIP" and unpack
 uv sync --extra gui
 uv run jblcli-gui
 uv run jblcli-gui --install-menu   # adds "JBL Control" to the Start menu (starts without a console window)

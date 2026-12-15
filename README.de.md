@@ -6,7 +6,7 @@ JBL-Kopfhörer ohne JBL-App steuern – Kommandozeile und kleine Oberfläche mit
 > ⚠️ **Inoffiziell.** Nicht mit JBL oder Harman International verbunden, nicht von ihnen unterstützt.
 > „JBL“ ist eine Marke von Harman International Industries. Nutzung auf eigene Gefahr.
 
-> Status **0.6.0**: JBL Live 770NC am echten Gerät geprüft (Ubuntu + macOS), Windows 11 in Arbeit, GUI mit Leisten-Symbol,
+> Status **0.6.1**: JBL Live 770NC am echten Gerät geprüft (Ubuntu, Windows 11, macOS), GUI mit Leisten-Symbol,
 > 12 Sprachen. Andere Modelle: siehe Prüfstatus.
 
 **Lizenz:** gemeinfrei ([Unlicense](LICENSE)) – forken, ändern, verkaufen, ohne Namensnennung. Mit starker
