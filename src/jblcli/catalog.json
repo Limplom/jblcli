@@ -1,0 +1,3458 @@
+{
+ "_source": {
+  "JBL Headphones": "5.38.2",
+  "JBL Portable": "6.9.33",
+  "note": "generiert von tools/gen_catalog.py - nicht von Hand bearbeiten"
+ },
+ "models": {
+  "0023": {
+   "name": "JBL Flip 3",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "TWS",
+   "transport": "PROTOCOL_SPP",
+   "series": "FLIP",
+   "features": [
+    "MFB_SUPPORT"
+   ]
+  },
+  "0024": {
+   "name": "JBL Xtreme",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "TWS",
+   "transport": "PROTOCOL_SPP",
+   "series": "XTREME",
+   "features": [
+    "MFB_SUPPORT"
+   ]
+  },
+  "1001": {
+   "name": "JBL REFLECT AWARE",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-avnera",
+   "chip": "Avnera",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": null,
+   "features": [],
+   "control_class": null
+  },
+  "1002": {
+   "name": "JBL EVEREST ELITE 100",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-avnera",
+   "chip": "Avnera",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": null,
+   "features": [],
+   "control_class": null
+  },
+  "1003": {
+   "name": "JBL EVEREST ELITE 150NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-avnera",
+   "chip": "Avnera",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": null,
+   "features": [],
+   "control_class": null
+  },
+  "1004": {
+   "name": "JBL EVEREST ELITE 300",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-avnera",
+   "chip": "Avnera",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": null,
+   "features": [],
+   "control_class": null
+  },
+  "1005": {
+   "name": "JBL EVEREST ELITE 700",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-avnera",
+   "chip": "Avnera",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": null,
+   "features": [],
+   "control_class": null
+  },
+  "1006": {
+   "name": "JBL EVEREST ELITE 750NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-avnera",
+   "chip": "Avnera",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": null,
+   "features": [],
+   "control_class": null
+  },
+  "1EBC": {
+   "name": "JBL Charge 3",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "CSR",
+   "transport": "PROTOCOL_BLE",
+   "series": "CHARGE",
+   "features": [
+    "FEEDBACK_SUPPORT",
+    "HFP_SUPPORT",
+    "MFB_SUPPORT"
+   ]
+  },
+  "1ED1": {
+   "name": "JBL Flip 4",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "CSR",
+   "transport": "PROTOCOL_BLE",
+   "series": "FLIP",
+   "features": [
+    "FEEDBACK_SUPPORT",
+    "HFP_SUPPORT",
+    "MFB_SUPPORT"
+   ]
+  },
+  "1ED2": {
+   "name": "JBL Pulse 3",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "CSR",
+   "transport": "PROTOCOL_BLE",
+   "series": "PULSE",
+   "features": [
+    "BRIGHTNESS_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HFP_SUPPORT",
+    "LED_SUPPORT",
+    "MFB_SUPPORT"
+   ]
+  },
+  "1EE7": {
+   "name": "JBL BoomBox(CSR)",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "CSR",
+   "transport": "PROTOCOL_BLE",
+   "series": "BOOMBOX",
+   "features": [
+    "EQ_OUTDOOR_INDOOR_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HFP_SUPPORT",
+    "MFB_SUPPORT"
+   ]
+  },
+  "1EFC": {
+   "name": "JBL Xtreme 2(CSR)",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "CSR",
+   "transport": "PROTOCOL_BLE",
+   "series": "XTREME",
+   "features": [
+    "FEEDBACK_SUPPORT",
+    "HFP_SUPPORT",
+    "MFB_SUPPORT"
+   ]
+  },
+  "1F11": {
+   "name": "JBL LIVE400BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Live220SdkControl"
+  },
+  "1F12": {
+   "name": "JBL LIVE500BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Live220SdkControl"
+  },
+  "1F15": {
+   "name": "JBL LIVE650BTNC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Live220SdkControl"
+  },
+  "1F17": {
+   "name": "JBL Charge 4(CSR)",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "CSR",
+   "transport": "PROTOCOL_BLE",
+   "series": "CHARGE",
+   "features": [
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "1F26": {
+   "name": "JBL Xtreme 2(QCC)",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "QCC",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "FEEDBACK_SUPPORT",
+    "HFP_SUPPORT",
+    "MFB_SUPPORT"
+   ]
+  },
+  "1F27": {
+   "name": "JBL BoomBox(QCC)",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "QCC",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "EQ_OUTDOOR_INDOOR_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HFP_SUPPORT",
+    "MFB_SUPPORT"
+   ]
+  },
+  "1F29": {
+   "name": "JBL Charge 4(QCC)",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "QCC",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "1F31": {
+   "name": "JBL Flip 5",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "FLIP",
+   "features": [
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "1F32": {
+   "name": "JBL LIVE220BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Live220SdkControl"
+  },
+  "1F37": {
+   "name": "JBL LIVE300TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Live300TwsSdkControl"
+  },
+  "1F40": {
+   "name": "JBL CLUB700BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Club700SdkControl"
+  },
+  "1F41": {
+   "name": "JBL CLUB950NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Club950SdkControl"
+  },
+  "1F42": {
+   "name": "JBL CLUB ONE",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.ClubOneControl"
+  },
+  "1F53": {
+   "name": "JBL BoomBox 2",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_GATT_BR_EDR",
+   "series": "BOOMBOX",
+   "features": [
+    "EQ_BALANCE_SUPPORT",
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "1F56": {
+   "name": "JBL Pulse 4",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "PULSE",
+   "features": [
+    "BRIGHTNESS_STATUS_SUPPORT",
+    "BRIGHTNESS_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "LED_SUPPORT"
+   ]
+  },
+  "1F60": {
+   "name": "UA PROJECT ROCK",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -10,
+    10
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.UAProjectSdkControl"
+  },
+  "1F65": {
+   "name": "JBL CLUB PRO+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.airoha.ClubProControl"
+  },
+  "2013": {
+   "name": "JBL CLUB700BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Club700SdkControl"
+  },
+  "2014": {
+   "name": "JBL CLUB950NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Club950SdkControl"
+  },
+  "2015": {
+   "name": "JBL CLUB ONE",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.ClubOneControl"
+  },
+  "201C": {
+   "name": "JBL REFLECT MINI NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.airoha.ReflectMiniNCControl"
+  },
+  "201D": {
+   "name": "JBL LIVE300TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.Live300TwsSdkControl"
+  },
+  "201F": {
+   "name": "JBL LIVE FREE NC+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.airoha.LiveFreeNCPlusControl"
+  },
+  "2020": {
+   "name": "JBL TOUR PRO+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -7,
+    7
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.BesSdkControl"
+  },
+  "2021": {
+   "name": "JBL TOUR ONE",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -7,
+    7
+   ],
+   "features": [
+    "ANC",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TourOneControl"
+  },
+  "2024": {
+   "name": "JBL LIVE FREE NC+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "CN",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.airoha.LiveFreeNCPlusControl"
+  },
+  "2027": {
+   "name": "JBL REFLECT MINI NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "CN",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.airoha.ReflectMiniNCControl"
+  },
+  "2028": {
+   "name": "JBL TOUR ONE",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -7,
+    7
+   ],
+   "features": [
+    "ANC",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TourOneControl"
+  },
+  "202B": {
+   "name": "JBL CLUB PRO+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "CN",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.airoha.ClubProControl"
+  },
+  "202C": {
+   "name": "JBL TOUR PRO+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -7,
+    7
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.BesSdkControl"
+  },
+  "202D": {
+   "name": "JBL RFL FLOW PRO",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.ReflectProSdkControl"
+  },
+  "202E": {
+   "name": "JBL RFL FLOW PRO",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.ReflectProSdkControl"
+  },
+  "202F": {
+   "name": "JBL Xtreme 3",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "XTREME",
+   "features": [
+    "EQ_BALANCE_SUPPORT",
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "2031": {
+   "name": "JBL LIVE460NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live460ncControl"
+  },
+  "2032": {
+   "name": "JBL LIVE460NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live460ncControl"
+  },
+  "2033": {
+   "name": "JBL LIVE660NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live460ncControl"
+  },
+  "2034": {
+   "name": "JBL LIVE660NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live460ncControl"
+  },
+  "2038": {
+   "name": "JBL Xtreme 2(GM)",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "QCC",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "203B": {
+   "name": "JBL LIVE PRO+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.LiveProPlusSdkControl"
+  },
+  "2040": {
+   "name": "JBL Charge 5",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "CHARGE",
+   "features": [
+    "EQ_BALANCE_SUPPORT",
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "2043": {
+   "name": "JBL LIVE PRO+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.LiveProPlusSdkControl"
+  },
+  "2044": {
+   "name": "UA PROJECT ROCK",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -10,
+    10
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.UAProjectSdkControl"
+  },
+  "2049": {
+   "name": "JBL TUNE130NC TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune130Control"
+  },
+  "204A": {
+   "name": "JBL TUNE130NC TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune130Control"
+  },
+  "204B": {
+   "name": "JBL TUNE230NC TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune230Control"
+  },
+  "204C": {
+   "name": "JBL TUNE230NC TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune230Control"
+  },
+  "204D": {
+   "name": "JBL ENDURANCE RACE TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.EnduranceRaceSdkControl"
+  },
+  "204E": {
+   "name": "JBL ENDURANCE RACE TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.EnduranceRaceSdkControl"
+  },
+  "204F": {
+   "name": "JBL Flip 6",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_GATT_BR_EDR",
+   "series": "FLIP",
+   "features": [
+    "EQ_BALANCE_SUPPORT",
+    "FEEDBACK_SUPPORT"
+   ]
+  },
+  "2050": {
+   "name": "JBL Pulse 5",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_GATT_BR_EDR",
+   "series": "PULSE",
+   "features": [
+    "EQ_BALANCE_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "LED_AMBIENT_SOUND_SUPPORT",
+    "LED_BRIGHTNESS_SUPPORT",
+    "LED_MOVEMENT_SPEED_SUPPORT",
+    "LED_PACKAGE_SUPPORT"
+   ]
+  },
+  "2058": {
+   "name": "JBL LIVE PRO 2 TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.LivePro2Control"
+  },
+  "2059": {
+   "name": "JBL LIVE PRO 2 TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.LivePro2Control"
+  },
+  "2060": {
+   "name": "JBL LIVE PRO+ TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.bes.LiveProPlusSdkControl"
+  },
+  "2067": {
+   "name": "JBL LIVE FREE 2 TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.LiveFree2Control"
+  },
+  "2068": {
+   "name": "JBL LIVE FREE 2 TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "CN",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.LiveFree2Control"
+  },
+  "206D": {
+   "name": "JBL BoomBox 3",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_GATT_BR_EDR",
+   "series": "BOOMBOX",
+   "features": [
+    "AURACAST_SUPPORT",
+    "EQ_BALANCE_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "PARTYBOOST_BUTTON_SUPPORT"
+   ]
+  },
+  "2075": {
+   "name": "JBL Boombox 3 Wi-Fi",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "MTK",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "REDIRECT_JBL_ONE"
+   ]
+  },
+  "207B": {
+   "name": "JBL Reflect Aero",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.ReflectAeroControl"
+  },
+  "207D": {
+   "name": "JBL Quantum TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.QuantumTwsControl"
+  },
+  "207E": {
+   "name": "JBL Quantum TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "CN",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.QuantumTwsControl"
+  },
+  "207F": {
+   "name": "JBL TUNE FLEX",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TuneFlexControl"
+  },
+  "2080": {
+   "name": "JBL TUNE FLEX",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TuneFlexControl"
+  },
+  "2083": {
+   "name": "JBL Endurance Peak 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.EndurancePeak3Control"
+  },
+  "2084": {
+   "name": "JBL Endurance Peak 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.EndurancePeak3Control"
+  },
+  "2085": {
+   "name": "JBL TOUR ONE M2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TourOne2Control"
+  },
+  "2086": {
+   "name": "JBL TOUR ONE M2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TourOne2Control"
+  },
+  "2089": {
+   "name": "JBL Quantum910",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "DashBoardPowerOff"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.Quantum910Control"
+  },
+  "208C": {
+   "name": "JBL Charge 5 Wi-Fi",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "MTK",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "REDIRECT_JBL_ONE"
+   ]
+  },
+  "2090": {
+   "name": "JBL WAVE BUDS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -8,
+    8
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.WaveControl"
+  },
+  "2091": {
+   "name": "JBL WAVE BEAM",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -8,
+    8
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.WaveControl"
+  },
+  "2092": {
+   "name": "JBL WAVE FLEX",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -11,
+    11
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.WaveControl"
+  },
+  "2093": {
+   "name": "JBL TOUR PRO 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -7,
+    7
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SmartCaseSettingCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TourPro2Control"
+  },
+  "2094": {
+   "name": "JBL TOUR PRO 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -7,
+    7
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SmartCaseSettingCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TourPro2Control"
+  },
+  "2099": {
+   "name": "JBL LIVE FLEX",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.LiveFlexControl"
+  },
+  "209A": {
+   "name": "JBL LIVE FLEX",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.LiveFlexControl"
+  },
+  "209E": {
+   "name": "JBL Quantum910X",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "DashBoardPowerOff"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.Quantum910Control"
+  },
+  "20A3": {
+   "name": "JBL Quantum910P",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "DashBoardPowerOff"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.Quantum910Control"
+  },
+  "20A6": {
+   "name": "JBL Quantum 360X",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Quantum360Control"
+  },
+  "20AC": {
+   "name": "JBL Quantum 360P",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Quantum360Control"
+  },
+  "20B3": {
+   "name": "JBL Tune 520BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune520BTControl"
+  },
+  "20B4": {
+   "name": "JBL Tune 720BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune720BTControl"
+  },
+  "20B5": {
+   "name": "JBL Tune 670NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-lea",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.lea.Tune670ncControl"
+  },
+  "20B6": {
+   "name": "JBL Tune 670NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-lea",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.lea.Tune670ncControl"
+  },
+  "20B7": {
+   "name": "JBL Tune 770NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-lea",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.lea.Tune770ncControl"
+  },
+  "20B8": {
+   "name": "JBL Tune 770NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-lea",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.lea.Tune770ncControl"
+  },
+  "20B9": {
+   "name": "JBL TUNE BUDS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TuneBudsControl"
+  },
+  "20BA": {
+   "name": "JBL TUNE BUDS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TuneBudsControl"
+  },
+  "20BB": {
+   "name": "JBL TUNE BEAM",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TuneBeamControl"
+  },
+  "20BC": {
+   "name": "JBL TUNE BEAM",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TuneBeamControl"
+  },
+  "20BD": {
+   "name": "JBL Quantum TWS Air",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -12,
+    12
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.QuantumAirTwsControl"
+  },
+  "20C4": {
+   "name": "JBL Soundgear Sense",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.SoundGearSenseControl"
+  },
+  "20CC": {
+   "name": "JBL Live 670NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live670NCControl"
+  },
+  "20CD": {
+   "name": "JBL Live 675NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live675NCControl"
+  },
+  "20CE": {
+   "name": "JBL Live 770NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live770NCControl"
+  },
+  "20CF": {
+   "name": "JBL Live 770NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live770NCControl"
+  },
+  "20DC": {
+   "name": "JBL Xtreme 4",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "XTREME",
+   "features": [
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "LONG_LASTING_STEREO",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ"
+   ]
+  },
+  "20E3": {
+   "name": "JBL Charge 6",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "CHARGE",
+   "features": [
+    "7_BANDS_EQ",
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ",
+    "SQ_SUPPORT"
+   ]
+  },
+  "20E4": {
+   "name": "JBL GO 4",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "GO",
+   "features": [
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ"
+   ]
+  },
+  "20E5": {
+   "name": "JBL TUNE235NC TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune230Control"
+  },
+  "20E6": {
+   "name": "JBL Soundgear Frames",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.SoundGearFramesControl"
+  },
+  "20E7": {
+   "name": "JBL Tune 525BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune520BTControl"
+  },
+  "20E8": {
+   "name": "JBL TOUR PRO 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -7,
+    7
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "EarCanalCompensation",
+    "Hotword",
+    "LeakageCompensation",
+    "SmartCaseSettingCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TourPro2Control"
+  },
+  "20ED": {
+   "name": "QUANTUM STREAM WIRELESS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "jbl.stc.com.cmdctr.QuantumStreamWirelessControl"
+  },
+  "20EF": {
+   "name": "JBL Live Beam 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "AutoCompensation",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SmartCaseSettingCard",
+    "SnNumber",
+    "TapToWakeCard",
+    "syncTimeFormat"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.LiveBeam3Control"
+  },
+  "20F0": {
+   "name": "JBL Live Flex 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "AutoCompensation",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SmartCaseSettingCard",
+    "SnNumber",
+    "TapToWakeCard",
+    "syncTimeFormat"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.LiveFlex3Control"
+  },
+  "20F1": {
+   "name": "JBL Live Buds 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "AutoCompensation",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SmartCaseSettingCard",
+    "SnNumber",
+    "TapToWakeCard",
+    "syncTimeFormat"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.LiveBuds3Control"
+  },
+  "20F2": {
+   "name": "JBL Tour Pro 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-lea",
+   "chip": "Airoha",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "AutoCompensation",
+    "BluetoothSource",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SmartCaseSettingCard",
+    "SnNumber",
+    "TapToWakeCard",
+    "auraCastSetting",
+    "chargeCaseFeatureOrder",
+    "findMyCaseStatus",
+    "syncTimeFormat"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.lea.TourPro3LeControl"
+  },
+  "20F5": {
+   "name": "JBL CLIP 5",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "CLIP",
+   "features": [
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ"
+   ]
+  },
+  "20F7": {
+   "name": "JBL Tune 520BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune520BTControl"
+  },
+  "20FE": {
+   "name": "JBL Wave Beam 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.WaveBeam2Control"
+  },
+  "20FF": {
+   "name": "JBL Wave Flex 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.WaveFlex2Control"
+  },
+  "2100": {
+   "name": "JBL Wave Buds 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.WaveBuds2Control"
+  },
+  "2101": {
+   "name": "JBL Tour One M3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TourOneM3Control"
+  },
+  "2102": {
+   "name": "JBL Vibe Beam 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.VibeBeam2Control"
+  },
+  "2103": {
+   "name": "JBL Vibe Flex 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.VibeFlex2Control"
+  },
+  "2104": {
+   "name": "JBL Vibe Buds 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.VibeBuds2Control"
+  },
+  "2105": {
+   "name": "JBL Junior 470NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Junior470Control"
+  },
+  "2106": {
+   "name": "JBL Junior 320BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Junior320Control"
+  },
+  "2107": {
+   "name": "JBL Flip 7",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "FLIP",
+   "features": [
+    "7_BANDS_EQ",
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ",
+    "SQ_SUPPORT"
+   ]
+  },
+  "210A": {
+   "name": "JBL GO 4",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "AURACAST_SUPPORT",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "LONG_LASTING_STEREO",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ"
+   ]
+  },
+  "210C": {
+   "name": "JBL Tune Buds 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.TuneBuds2Control"
+  },
+  "210D": {
+   "name": "JBL Tune Beam 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.TuneBeam2Control"
+  },
+  "210E": {
+   "name": "JBL Tune Flex 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.TuneFlex2Control"
+  },
+  "2110": {
+   "name": "JBL Endurance Race 2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.EnduranceRace2Control"
+  },
+  "2113": {
+   "name": "JBL Quantum 360",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BT",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Quantum360Control"
+  },
+  "211E": {
+   "name": "JBL Tune 245NC TWS",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.TuneBeamControl"
+  },
+  "2122": {
+   "name": "JBL Tune 527BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Tune520BTControl"
+  },
+  "2123": {
+   "name": "JBL Tune 775NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.Tune770ncControl"
+  },
+  "2124": {
+   "name": "JBL Live 775NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "LeakageCompensation",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.Live770NCControl"
+  },
+  "212A": {
+   "name": "JBL Endurance Peak 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.EndurancePeak3Control"
+  },
+  "212B": {
+   "name": "JBL Endurance Peak 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "CN",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.bes.EndurancePeak3Control"
+  },
+  "2132": {
+   "name": "JBL Grip",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "Grip",
+   "features": [
+    "7_BANDS_EQ",
+    "AMBIENT_SOUNDS",
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "BRIGHTNESS",
+    "COLOR_MODE_PRESETS",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "LIGHT_SHOW",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ",
+    "PROTOCOL_4",
+    "SQ_SUPPORT",
+    "TEMPERATURE",
+    "TEMPO"
+   ]
+  },
+  "2133": {
+   "name": "JBL Sense Lite",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TourOneM3Control"
+  },
+  "2134": {
+   "name": "JBL Endurance Zone",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TourOneM3Control"
+  },
+  "2135": {
+   "name": "JBL Tune 135BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TourOneM3Control"
+  },
+  "2136": {
+   "name": "JBL Tune 235BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TourOneM3Control"
+  },
+  "214B": {
+   "name": "JBL Smart Tx",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SmartCaseSettingCard",
+    "SnNumber",
+    "TapToWakeCard",
+    "auraCastSetting",
+    "chargeCaseFeatureOrder",
+    "findMyCaseStatus",
+    "syncTimeFormat"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.SmartTxControl"
+  },
+  "214C": {
+   "name": "JBL Tuner 3",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "TUNER",
+   "features": [
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ",
+    "RADIO_SUPPORT",
+    "SCREEN_DISPLAY_BRIGHTNESS",
+    "SQ_SUPPORT"
+   ]
+  },
+  "214E": {
+   "name": "JBL BoomBox 4",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "BOOMBOX",
+   "features": [
+    "7_BANDS_EQ",
+    "AURACAST_SUPPORT",
+    "BASS_BOOST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "LE_AUDIO_CONNECTION_SUPPORT",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ",
+    "PROTOCOL_4",
+    "SQ_SUPPORT"
+   ]
+  },
+  "214F": {
+   "name": "JBL Endurance Run 3 Wireless",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.EnduranceRun3Control"
+  },
+  "2150": {
+   "name": "JBL Endurance Pace",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.EndurancePaceControl"
+  },
+  "2151": {
+   "name": "JBL Endurance Peak 4",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.EndurancePeak4Control"
+  },
+  "2152": {
+   "name": "JBL Soundgear Clips",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.SoundgearClipControl"
+  },
+  "2153": {
+   "name": "JBL Sense Pro",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.SenseProControl"
+  },
+  "2154": {
+   "name": "JBL Junior Free",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.JuniorFreeControl"
+  },
+  "215C": {
+   "name": "JBLGo4DUOL",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": "GO",
+   "features": [
+    "AIR_TOUCH_STEREO",
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ"
+   ]
+  },
+  "215D": {
+   "name": "JBL Tune 777NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-airoha",
+   "chip": "Airoha",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.airoha.Tune770ncControl"
+  },
+  "215E": {
+   "name": "JBL Tune 680NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune680Control"
+  },
+  "215F": {
+   "name": "JBL Tune 780NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune680Control"
+  },
+  "2160": {
+   "name": "JBL Live 680NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Live680NCControl"
+  },
+  "2161": {
+   "name": "JBL Live 780NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Live680NCControl"
+  },
+  "2162": {
+   "name": "JBL Tune 530BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune530Control"
+  },
+  "2163": {
+   "name": "JBL Tune 730BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune530Control"
+  },
+  "2164": {
+   "name": "JBL Tune 255NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol3",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "DeviceUsageSumCard",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol3.TuneBeam2Control"
+  },
+  "2168": {
+   "name": "JBL GO 5",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "7_BANDS_EQ",
+    "AIR_TOUCH_SUPPORT",
+    "AURACAST_SUPPORT",
+    "AUTO_POWER_OFF_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "DUAL_LLS_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "LIGHT_SHOW",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ",
+    "PROTOCOL_4",
+    "SQ_SUPPORT"
+   ]
+  },
+  "2169": {
+   "name": "JBL Xtreme 5",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "7_BANDS_EQ",
+    "AURACAST_SUPPORT",
+    "AUTO_POWER_OFF_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "COLOR_MODE",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "LIGHT_SHOW",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ",
+    "PROTOCOL_4",
+    "SQ_SUPPORT"
+   ]
+  },
+  "2179": {
+   "name": "JBL Live Beam 4",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": null,
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.LiveTws4Control"
+  },
+  "217B": {
+   "name": "JBL Live Buds 4",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": null,
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.LiveTws4Control"
+  },
+  "217D": {
+   "name": "JBL Live Flex 4",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": null,
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.LiveTws4Control"
+  },
+  "2181": {
+   "name": "JBLGo4DUOR",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-legacy",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "AIR_TOUCH_STEREO",
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PLAY_TIME_BOOST",
+    "PRESET_EQ"
+   ]
+  },
+  "2185": {
+   "name": "JBL Flip Essential 3 SE",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "7_BANDS_EQ",
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PRESET_EQ",
+    "PROTOCOL_4",
+    "SQ_SUPPORT"
+   ]
+  },
+  "2188": {
+   "name": "JBL Tune 520BT2",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune530Control"
+  },
+  "2189": {
+   "name": "JBL Tune 530BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune530Control"
+  },
+  "218A": {
+   "name": "JBL Charge Essential 3 SE",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "7_BANDS_EQ",
+    "AURACAST_SUPPORT",
+    "BATTERY_NOTIFICATION_SUPPORT",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "BLE_DISCOVERY_CONNECT_ONLY",
+    "DEVICE_USAGE_SUMMARY_SUPPORT",
+    "FACTORY_RESET_SUPPORT",
+    "FEEDBACK_SUPPORT",
+    "HORIZONTAL_DEVICE",
+    "NON_PARTY_BOOST_SUPPORT",
+    "ONE_TOUCH_BACK_SUPPORT",
+    "PRESET_EQ",
+    "PROTOCOL_4",
+    "SQ_SUPPORT"
+   ]
+  },
+  "218B": {
+   "name": "JBL Pulse 6",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "PROTOCOL_4"
+   ]
+  },
+  "2193": {
+   "name": "JBL Tour One M4",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": null
+  },
+  "2194": {
+   "name": "JBL Tune 535BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune530Control"
+  },
+  "2195": {
+   "name": "JBL Tune 735BT",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Rtk",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune530Control"
+  },
+  "21A2": {
+   "name": "JBL CLIP 6",
+   "kind": "speaker",
+   "app": "JBL Portable",
+   "family": "spk-protocol4",
+   "chip": "Vimicro",
+   "transport": "PROTOCOL_BLE",
+   "series": null,
+   "features": [
+    "PROTOCOL_4"
+   ]
+  },
+  "21A4": {
+   "name": "JBL Tune 785NC",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [
+    "ANC",
+    "DashBoardPowerOff",
+    "Hotword",
+    "SnNumber"
+   ],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.Tune680Control"
+  },
+  "21AB": {
+   "name": "JBL Wave Buds 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.WaveFlex3Control"
+  },
+  "21AC": {
+   "name": "JBL Wave Beam 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.WaveFlex3Control"
+  },
+  "21AD": {
+   "name": "JBL Wave Flex 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.WaveFlex3Control"
+  },
+  "21AE": {
+   "name": "JBL Tour Pro 4",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BR_EDR",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": null
+  },
+  "21B2": {
+   "name": "JBL Vibe Flex 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.WaveFlex3Control"
+  },
+  "21B3": {
+   "name": "JBL Vibe Buds 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.WaveFlex3Control"
+  },
+  "21B4": {
+   "name": "JBL Vibe Beam 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.WaveFlex3Control"
+  },
+  "21B6": {
+   "name": "JBL Tune Flex 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TuneFlex3Control"
+  },
+  "21B7": {
+   "name": "JBL Tune Buds 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TuneFlex3Control"
+  },
+  "21B8": {
+   "name": "JBL Tune Beam 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TuneBeam3Control"
+  },
+  "21B9": {
+   "name": "JBL Tune Beam 3",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-protocol4",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": "com.harman.cmdctrl.imp.control.u3.protocol4.TuneBeam3Control"
+  },
+  "21BE": {
+   "name": "JBL Smart Tx",
+   "kind": "headphones",
+   "app": "JBL Headphones",
+   "family": "hp-bes",
+   "chip": "Bes",
+   "transport": "BLE",
+   "region": "GLOBAL",
+   "eq_gain_range": [
+    -6,
+    6
+   ],
+   "features": [],
+   "control_class": null
+  }
+ }
+}

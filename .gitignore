@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+# Rohmitschnitte enthalten Geraeteadressen
+*.btsnoop
+*.log
+*.pcap

@@ -1,0 +1,23 @@
+{
+ "_note": "Nur Modelle eintragen, die am echten Geraet getestet wurden: PID -> Datum, Firmware, getestete Funktionen.",
+ "models": {
+  "20CE": {
+   "name": "JBL Live 770NC",
+   "date": "2026-12-14",
+   "host": "Ubuntu (BlueZ, bleak)",
+   "tested": [
+    "info",
+    "status (Akku, ANC, EQ, Raumsound, Low-Volume-EQ)",
+    "anc ambient",
+    "anc anc"
+   ],
+   "byte_identical_to_app": [
+    "eq presets",
+    "spatial",
+    "lowvol",
+    "anc off/talkthru"
+   ],
+   "note": "Schreiben am Geraet bestaetigt fuer ANC; uebrige Schreibbefehle byte-identisch zum App-Mitschnitt"
+  }
+ }
+}
